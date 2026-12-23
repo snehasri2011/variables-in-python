@@ -1,0 +1,13 @@
+#simple if-else statement
+#multiple statements in if blok and else block
+marks=int(input("enter marks(0-100)"))
+if marks >= 50:
+  print("Result:pass")
+  print(f"you scored {marks}/100")
+else:
+  print("Result:fail")
+  print(f"you need{50-marks} more marks to pass")
+#output
+#enter marks(0-100)34
+#Result:fail
+#you need 16 more marks to pass
